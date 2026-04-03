@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body{
+  font-family:'Lora', serif;
+  font-size: 18px;
+  margin: 0px;
+}
+h1,h2,h3 {
+  font-family:'Lora', serif;
+  font-weight: bold; 
+}
+a{
+ text-decoration: none;
+
+#apply-section {
+  padding: 100px 0;
+}
+
+#apply-section div[data-tf-live] {
+  min-height: 500px;
+}
